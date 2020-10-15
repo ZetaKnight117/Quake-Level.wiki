@@ -1,6 +1,6 @@
 # Personal Journal
 
-#Entry 1 
+# Entry 1 
 Overall Idea has been thought about and is in progress. Now it about time to start the level.
 
 # Entry 2
