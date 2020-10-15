@@ -19,4 +19,4 @@ Overall Idea has been thought about and is in progress. Now it about time to sta
 ## Entry 5
 (10/14/2020)
 Overall design of the Quake Deathmatch level is complete and here's a video of the level.
- [![YouTube thumbnail](https://www.youtube.com/watch?v=7KWW_lktgXU&feature=youtu.be)
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=7KWW_lktgXU)](https://www.youtube.com/watch?v=7KWW_lktgXU&feature=youtu.be)
