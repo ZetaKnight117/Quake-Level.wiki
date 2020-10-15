@@ -15,3 +15,8 @@ Overall Idea has been thought about and is in progress. Now it about time to sta
 ## Entry 4 
 (10/14/2020)
  Quake Map Part 1 completed. The over design is finished and it's currently playable and in my Quake level GitHub.
+
+## Entry 5
+(10/14/2020)
+Overall design of the Quake Deathmatch level is complete and here's a video of the level.
+ [![YouTube thumbnail](https://www.youtube.com/watch?v=7KWW_lktgXU&feature=youtu.be)
