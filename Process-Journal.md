@@ -43,8 +43,8 @@ Now
 ## Entry 9
 (10/22/2020)
 The ammo and other items has been added to my level with more spawn points as play testers said they were stuck on a certain spawn point. Meaning that one of the spawners was not set up property, Likely stuck on the wall of was in the air. Mare details has been added as example of these two comparison 
-
 Before:
+
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/beforeshot.PNG)
 
 After:
