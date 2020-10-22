@@ -14,15 +14,15 @@ Overall Idea has been thought about and is in progress. Now it about time to sta
 
 ## Entry 4 
 (10/14/2020)
- Quake Map Part 1 completed. The over design is finished and it's currently playable and in my Quake level GitHub
+ Quake Map Part 1 completed. The over design is finished and it's currently playable and in my Quake level GitHub.
 
 ## Entry 5
 (10/14/2020)
-Overall design of the Quake Deathmatch level is complete. Now what I have to later is to add more weapon and pick up items and texture to the map itself.
+Overall design of the Quake Deathmatch level is complete. Now what I have to later is to add more weapon and pick up items and texture to the map itself. The main challenge that I had to face was to make sure my top floor was together. As this is my first time that I made an extra floor in a level. But it became a success.
 
 ## Entry 6
 (10/14/2020)
-Here's the link to my Quake map overview video below.
+Here's the link to my Quake map overview video below. 
  [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=7KWW_lktgXU)](https://www.youtube.com/watch?v=7KWW_lktgXU&feature=youtu.be)
 
 ## Entry 7
@@ -31,7 +31,7 @@ The feed back that I got was overall really good but a few said that the map was
 
 ## Entry 8
 (10/22/2020)
-The map texture in my level has been added. Now to added the items to my level. And added more detail to make the map less simpler as players have said the map look plain.
+The map texture in my level has been added. Now to added the items to my level. And added more detail to make the map less simpler as players have said the map look plain. There wasn't a lot of detail to the map with is evidence that the map was really plain.
 Now:
 [The map design now] https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/After%20pic.PNG
 
