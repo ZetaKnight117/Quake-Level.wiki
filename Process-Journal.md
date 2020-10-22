@@ -27,12 +27,19 @@ Here's the link to my Quake map overview video below.
 
 ## Entry 7
 (10/22/2020)
+The feed back that I got was overall really good but a few said that the map was simple. And the player were getting killed right after they spawn. And how one spawn point was not working properly.
+
+## Entry 8
+(10/22/2020)
 The map texture in my level has been added. Now to added the items to my level. And added more detail to make the map less simpler as players have said the map look plain.
 Now:
 [The map design now] https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/After%20pic.PNG
 
+Before:
+![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/Beforepic.PNG)
+Now
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/After%20pic.PNG)
 
-## Entry 8
+## Entry 9
 (10/22/2020)
 The ammo and other items has been added to my level with more spawn points as ply testers said they were stuck on a certain spawn point.
