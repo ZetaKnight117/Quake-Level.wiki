@@ -28,6 +28,7 @@ Here's the link to my Quake map overview video below.
 ## Entry 6
 (10/22/2020)
 The map texture in my level has been added. Now to added the items to my level. And added more detail to make the map less simpler as players have said the map look plain.
+Now:
 [The map design now] https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/After%20pic.PNG
 
 ## Entry 7
