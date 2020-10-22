@@ -25,12 +25,13 @@ Overall design of the Quake Deathmatch level is complete. Now what I have to lat
 Here's the link to my Quake map overview video below.
  [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=7KWW_lktgXU)](https://www.youtube.com/watch?v=7KWW_lktgXU&feature=youtu.be)
 
-## Entry 6
+## Entry 7
 (10/22/2020)
 The map texture in my level has been added. Now to added the items to my level. And added more detail to make the map less simpler as players have said the map look plain.
 Now:
 [The map design now] https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/After%20pic.PNG
+![Alt Text] ( https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/After%20pic.PNG)
 
-## Entry 7
+## Entry 8
 (10/22/2020)
 The ammo and other items has been added to my level with more spawn points as ply testers said they were stuck on a certain spawn point.
