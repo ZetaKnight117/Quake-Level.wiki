@@ -24,3 +24,7 @@ Overall design of the Quake Deathmatch level is complete. Now what I have to lat
 (10/14/2020)
 Here's the link to my Quake map overview video below.
  [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=7KWW_lktgXU)](https://www.youtube.com/watch?v=7KWW_lktgXU&feature=youtu.be)
+
+## Entry 6
+(10/22/2020)
+The map texture in my level has been added. Now to added the items to my level.
