@@ -14,7 +14,7 @@ Overall Idea has been thought about and is in progress. Now it about time to sta
 
 ## Entry 4 
 (10/14/2020)
- Quake Map Part 1 completed. The over design is finished and it's currently playable and in my Quake level GitHub.
+ Quake Map Part 1 completed. The over design is finished and it's currently playable and in my Quake level GitHub
 
 ## Entry 5
 (10/14/2020)
@@ -28,3 +28,7 @@ Here's the link to my Quake map overview video below.
 ## Entry 6
 (10/22/2020)
 The map texture in my level has been added. Now to added the items to my level.
+
+## Entry 7
+(10/22/2020)
+The ammo and other items has been added to my level with more spawnpoints.
