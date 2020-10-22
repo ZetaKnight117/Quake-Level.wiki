@@ -2,7 +2,7 @@
 
 ## Entry 1
 (10/5/2020)
-Overall Idea has been thought about and is in progress. Now it about time to start the level.
+Overall Idea for my multiplayer level has been thought about and is in progress. Now it about time to start creating the level. Some of the challenges that I will be facing is how to make the level good. For one thing I know I have to make sure that everything on the level is functional and has no errors even the littlest of errors can mess up my map.
 
 ## Entry 2
 (10/5/2020)
@@ -42,7 +42,7 @@ Now
 
 ## Entry 9
 (10/22/2020)
-The ammo and other items has been added to my level with more spawn points as play testers said they were stuck on a certain spawn point. Meaning that one of the spawners was not set up property, Likely stuck on the wall of was in the air. Mare details has been added as example of these two comparison screenshot of a certain area of the map.
+The ammo and other items has been added to my level with more spawn points as play testers said they were stuck on a certain spawn point. Meaning that one of the spawners was not set up property, Likely stuck on the wall of was in the air. Mare details has been added as example of these two comparison screenshot of a certain area of the map. So far the multiplayer level is really going well and I hope it continues as I want the make the level the best it can be.
  
 Before:
 
