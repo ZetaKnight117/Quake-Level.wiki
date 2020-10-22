@@ -27,8 +27,8 @@ Here's the link to my Quake map overview video below.
 
 ## Entry 6
 (10/22/2020)
-The map texture in my level has been added. Now to added the items to my level.
+The map texture in my level has been added. Now to added the items to my level. And added more detail to make the map less simpler as players have said the map look plain.
 
 ## Entry 7
 (10/22/2020)
-The ammo and other items has been added to my level with more spawnpoints.
+The ammo and other items has been added to my level with more spawn points as ply testers said they were stuck on a certain spawn point.
