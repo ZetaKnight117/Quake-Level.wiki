@@ -25,6 +25,9 @@ Reminder this is not finished this is just you players can play test the level s
 (10/14/2020)
 
 Overall design of the Quake Deathmatch level is complete. Now what I have to later is to add more weapon and pick up items and texture to the map itself. The main challenge that I had to face was to make sure my top floor was together. As this is my first time that I made an extra floor in a level. But it became a success.
+Overall view of the Top Floor in the Multiplayer level
+![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/top%20floor.PNG)
+
 
 ## Entry 6
 (10/14/2020)
