@@ -35,8 +35,10 @@ Here's the link to my Quake map overview video below. This is a walkthrough of h
 ## Entry 7
 (10/22/2020)
 
-The feed back that I got was overall really good but a few said that the map was simple. And the player were getting killed right after they spawn. And how one spawn point was not working properly. Turned out that the spawn point of the map was not on the floor but in the the air connected to a empty space. 
+The feed back that I got was overall really good but a few said that the map was simple. And the player were getting killed right after they spawn. And how one spawn point was not working properly. Turned out that the spawn point of the map was not on the floor but in the the air connected to a empty space. Also the play test show that when they spawn the died quickly. 
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/feedback%20shot.PNG)
+ Also the play test show that when they spawn the died quickly. 
+![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/feedback%20shot%201.PNG)
 
 ## Entry 8
 (10/22/2020)
