@@ -29,18 +29,19 @@ Overall design of the Quake Deathmatch level is complete. Now what I have to lat
 ## Entry 6
 (10/14/2020)
 
-Here's the link to my Quake map overview video below. 
+Here's the link to my Quake map overview video below. This is a walkthrough of how the level is going to be
  [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=7KWW_lktgXU)](https://www.youtube.com/watch?v=7KWW_lktgXU&feature=youtu.be)
 
 ## Entry 7
 (10/22/2020)
 
-The feed back that I got was overall really good but a few said that the map was simple. And the player were getting killed right after they spawn. And how one spawn point was not working properly.
+The feed back that I got was overall really good but a few said that the map was simple. And the player were getting killed right after they spawn. And how one spawn point was not working properly. Turned out that the spawn point of the map was not on the floor but in the the air connected to a empty space. 
+![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/feedback%20shot.PNG)
 
 ## Entry 8
 (10/22/2020)
 
-The map texture in my level has been added. Now to added the items to my level. And added more detail to make the map less simpler as players have said the map look plain. There wasn't a lot of detail to the map with is evidence that the map was really plain.
+The map texture in my level has been added. Now to added the items to my level. And added more detail to make the map less simpler as players have said the map look plain. There wasn't a lot of detail to the map with is evidence that the map was really plain. And that there were no items in the map which I didn't add yet to make sure that the map work well.
 Now:
 [The map design now] https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/After%20pic.PNG
 
@@ -52,7 +53,7 @@ Now
 ## Entry 9
 (10/22/2020)
 
-The ammo and other items has been added to my level with more spawn points as play testers said they were stuck on a certain spawn point. Meaning that one of the spawners was not set up property, Likely stuck on the wall of was in the air. Mare details has been added as example of these two comparison screenshot of a certain area of the map. So far the multiplayer level is really going well and I hope it continues as I want the make the level the best it can be.
+The ammo and other items has been added to my level with more spawn points as play testers said they were stuck on a certain spawn point. Meaning that one of the spawners was not set up property, Likely stuck on the wall of was in the air. Mare details has been added as example of these two comparison screenshot of a certain area of the map. So far the multiplayer level is really going well and I hope it continues as I want the make the level the best it can be. So far the level is really coming out really good. Now all I have to do is add textures and lighting.
  
 Before:
 
