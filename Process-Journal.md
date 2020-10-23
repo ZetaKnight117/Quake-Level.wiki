@@ -19,7 +19,7 @@ Overall Idea for my multiplayer level has been thought about and is in progress.
 (10/14/2020)
 
  Quake Map Part 1 completed. The over design is finished and it's currently playable and in my Quake level GitHub. 
-Reminder this is not finished this is just you players can play test the level so so how the overall layout of the level will be.
+Reminder this is not finished this is just you players can play test the level so so how the overall layout of the level will be. One of the Challenges that I had to overcome was making the another floor on the map as it was something new I've done and it was a success.
 
 ## Entry 5
 (10/14/2020)
