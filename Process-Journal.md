@@ -39,7 +39,7 @@ Here's the link to my Quake map overview video below. This is a walkthrough of h
 ## Entry 7
 (10/22/2020)
 
-The feed back that I got was overall really good but a few said that the map was simple. And the player were getting killed right after they spawn. And how one spawn point was not working properly. Turned out that the spawn point of the map was not on the floor but in the the air connected to a empty space. 
+The feed back that I got was overall really good but a few said that the map was simple. And the player were getting killed right after they spawn. And how one spawn point was not working properly. Turned out that the spawn point of the map was not on the floor but in the the air connected to a empty space. At end of doing the tasks for my level I had a little more time and decided to 
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/feedback%20shot.PNG)
  Also the play test show that when they spawn the died quickly. 
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/feedback%20shot%201.PNG)
@@ -47,11 +47,8 @@ The feed back that I got was overall really good but a few said that the map was
 ## Entry 8
 (10/22/2020)
 
-The map texture in my level has been added. Now to added the items to my level. And added more detail to make the map less simpler as players have said the map look plain. There wasn't a lot of detail to the map with is evidence that the map was really plain. And that there were no items in the map which I didn't add yet to make sure that the map work well.
-Now:
-[The map design now] https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/After%20pic.PNG
-
-Before:
+The map texture in my level has been added. Now to added the items to my level. And added more detail to make the map less simpler as players have said the map look plain. There wasn't a lot of detail to the map with is evidence that the map was really plain. At end of doing the tasks for my level I had a little more time and decided to add some texture to my level. I also added the other weapons and the health and armor packs.
+ Before:
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/Beforepic.PNG)
 Now
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/After%20pic.PNG)
@@ -59,7 +56,8 @@ Now
 ## Entry 9
 (10/22/2020)
 
-The ammo and other items has been added to my level with more spawn points as play testers said they were stuck on a certain spawn point. Meaning that one of the spawners was not set up property, Likely stuck on the wall of was in the air. Mare details has been added as example of these two comparison screenshot of a certain area of the map. So far the multiplayer level is really going well and I hope it continues as I want the make the level the best it can be. So far the level is really coming out really good. Now all I have to do is add textures and lighting.
+Now that the ammo and other items has been added to my level as there  were no items in the first version of my level. I also added more spawn points as play testers said they were stuck on a certain spawn point. Meaning that one of the spawn points was not set up property, Likely stuck on the wall of was in the air. As you noticed there are a little more structural detail in the level as well as I wanted to make more like some old place underground. More details has been added as example of these two comparison screenshot of a certain area of the map. So far the multiplayer level is really going well and I hope it continues as I want the make the level the best it can be. So far the level is really coming out really good. Now all I have to do is add the finalized textures and lighting. As you noticed there are a little more structural detail in the level as well as I wanted to make more like some old place underground.
+
  
 Before:
 
