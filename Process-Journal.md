@@ -13,7 +13,7 @@ Overall Idea for my multiplayer level has been thought about and is in progress.
 ## Entry 3 
 (10/12/2020)
 
- Quake Map in production starting to create the overall design of the map. I have to make sure that the map is large enough for at most 4 players. And I also have to make  another floor for my level.
+ Quake Map in production starting to create the overall design of the map. I have to make sure that the map is large enough for at most 4 players. And I also have to make another floor for my level. And also to add the spawn points to my level as well.
 
 ## Entry 4 
 (10/14/2020)
