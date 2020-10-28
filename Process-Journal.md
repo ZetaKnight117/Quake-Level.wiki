@@ -68,6 +68,6 @@ After:
 ## Entry 10
 (10/28/2020)
 
-The results for the enjoyment of the map was really good as play testers like it very well.
+The results for the enjoyment of the map was really good as play testers like it very well. The result from the second playtest was more improved than the first play test as the playtesters form the first play test said that the level was really plain. 
 
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/playest%20game%20results.PNG)
