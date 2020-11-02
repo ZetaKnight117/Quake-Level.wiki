@@ -82,4 +82,4 @@ This is one of the area that I've textured and lit. I wanted to make it where it
 ## Entry 11
 (11/1/2020)
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=dXMw9IyPuDo)(https://www.youtube.com/watch?v=dXMw9IyPuDo&feature=youtu.be)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=dXMw9IyPuDo)](https://www.youtube.com/watch?v=dXMw9IyPuDo&feature=youtu.be)
