@@ -81,5 +81,5 @@ This is one of the area that I've textured and lit. I wanted to make it where it
 
 ## Entry 11
 (11/1/2020)
-
+Overall I had a fun experience making a multiplayer map. It was very challenging but fun. And I have high hopes that I will make more levels and make them even better.
 [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=dXMw9IyPuDo)](https://www.youtube.com/watch?v=dXMw9IyPuDo&feature=youtu.be)
