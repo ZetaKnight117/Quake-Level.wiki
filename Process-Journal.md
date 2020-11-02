@@ -71,3 +71,10 @@ After:
 The results for the enjoyment of the map was really good as play testers like it very well. The result from the second playtest was more improved than the first play test as the playtesters form the first play test said that the level was really plain. I don't really need to make adjustments to the level since there was a lot of improvement of the map but I will add more detail to the map.
 
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/playest%20game%20results.PNG)
+
+## Entry 11
+(10/31/2020)
+
+This is one of the area that I've textured and lit. I wanted to make it where it's and old temple ruin where there was a lot of crazy stuff happening in the and some evil face that is supposedly alive when you go in the area. I wanted to have an area that was still active after some time. Especially when you go around the level you will see a lot of hieroglyphics in other areas around the map.
+
+![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/quake%20pic%202.PNG)
