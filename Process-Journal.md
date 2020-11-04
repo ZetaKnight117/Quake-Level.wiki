@@ -72,14 +72,19 @@ The results for the enjoyment of the map was really good as play testers like it
 
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/playest%20game%20results.PNG)
 
-## Entry 11
+## Entry 11 
+This data here show that people like the overall level design better during playtest 2 than how to was in playtest 1. So Now what want to do I do is to add more textures and other details for the map.
+
+![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/level%20design%20rating.PNG)
+
+## Entry 12
 (10/31/2020)
 
 This is one of the area that I've textured and lit. I wanted to make it where it's and old temple ruin where there was a lot of crazy stuff happening in the and some evil face that is supposedly alive when you go in the area. I wanted to have an area that was still active after some time. Especially when you go around the level you will see a lot of hieroglyphics in other areas around the map.
 
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/quake%20pic%202.PNG)
 
-## Entry 11
+## Entry 13
 (11/1/2020)
 
 Overall I had a fun experience making a multiplayer map. It was very challenging but fun. And I have high hopes that I will make more levels and make them even better.
