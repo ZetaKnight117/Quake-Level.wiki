@@ -73,6 +73,7 @@ The results for the enjoyment of the map was really good as play testers like it
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/playest%20game%20results.PNG)
 
 ## Entry 11 
+(10/31/2020)
 This data here show that people like the overall level design better during playtest 2 than how to was in playtest 1. So Now what want to do I do is to add more textures and other details for the map.
 
 ![Alt Text](https://github.com/ZetaKnight117/Quake-Level/blob/main/Images/level%20design%20rating.PNG)
